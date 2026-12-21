@@ -1,0 +1,15 @@
+WEBSITE TRAFFIC ANALYSIS
+------------------------------
+Total Users          : 45
+Total Sessions       : 50
+Engaged Sessions     : 35
+Average Duration     : 105 sec
+Bounce Rate          : 30%
+Engagement Rate      : 70%
+TRAFFIC SOURCES
+------------------------------
+Direct               : 20 (40%)
+WhatsApp             : 15 (30%)
+Instagram            : 10 (20%)
+Referral             :  5 (10%)
+Highest Traffic Source: Direct

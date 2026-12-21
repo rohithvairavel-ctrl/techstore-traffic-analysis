@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TechStore demo electronics storefront">
+  <title>TechStore — Everyday electronics</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/analytics.js"></script>
+  <script defer src="assets/store.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap nav">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">ϟ</span>TechStore</a>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <button id="open-bag" class="bag-button" type="button" aria-haspopup="dialog">Bag <span id="bag-count">0</span></button>
+  </div></header>
+  <main class="wrap" id="main"><section class="hero"><div class="hero-content"><p class="eyebrow">Electronics &amp; accessories</p><h1>Better everyday tech.</h1><p>Discover wireless audio and desk essentials built for the way you work, play and listen.</p><a class="button" href="products.html">Explore products <span aria-hidden="true">↗</span></a></div><div class="photo hero-photo" role="img" aria-label="Graphite headphones in a dark studio with green rim lighting"></div></section><section class="section"><div class="section-top"><h2>Shop the collection</h2><a href="products.html">View all products ↗</a></div><div class="cards"><article class="card" data-category="audio"><div class="photo headphones" role="img" aria-label="Graphite wireless over-ear headphones"></div><div class="card-body"><span class="category">Audio</span><div class="card-row"><h3>Studio One Headphones</h3><strong>$129</strong></div><div class="card-actions"><button class="text-button" data-details="headphones" aria-label="View details for Studio One Headphones">View details</button><button class="button secondary" data-add="headphones" aria-label="Add Studio One Headphones to bag">Add to bag</button></div></div></article><article class="card" data-category="workspace"><div class="photo keyboard" role="img" aria-label="Compact off-white mechanical keyboard"></div><div class="card-body"><span class="category">Workspace</span><div class="card-row"><h3>Form 75 Keyboard</h3><strong>$89</strong></div><div class="card-actions"><button class="text-button" data-details="keyboard" aria-label="View details for Form 75 Keyboard">View details</button><button class="button secondary" data-add="keyboard" aria-label="Add Form 75 Keyboard to bag">Add to bag</button></div></div></article><article class="card" data-category="audio"><div class="photo speaker" role="img" aria-label="Olive portable fabric speaker"></div><div class="card-body"><span class="category">Audio</span><div class="card-row"><h3>Field Mini Speaker</h3><strong>$59</strong></div><div class="card-actions"><button class="text-button" data-details="speaker" aria-label="View details for Field Mini Speaker">View details</button><button class="button secondary" data-add="speaker" aria-label="Add Field Mini Speaker to bag">Add to bag</button></div></div></article></div></section></main>
+  <footer><div class="wrap foot"><span>TechStore · Electronics demo</span><a href="about.html">About this project</a></div></footer>
+  <p id="store-status" class="sr-only" role="status"></p>
+  <dialog id="bag" aria-labelledby="bag-title">
+    <div class="dialog-top"><h2 id="bag-title">Your bag</h2><form method="dialog"><button class="button secondary">Close</button></form></div>
+    <ul id="bag-items"></ul><p>Subtotal <strong id="bag-total"></strong></p><p class="body-copy">This demo bag does not process orders.</p>
+  </dialog>
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="dialog-top"><h2 id="details-title"></h2><form method="dialog"><button class="button secondary">Close</button></form></div>
+    <p></p>
+  </dialog>
+</body>
+</html>

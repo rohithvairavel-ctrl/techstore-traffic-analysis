@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TechStore demo electronics storefront">
+  <title>About | TechStore</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/analytics.js"></script>
+  <script defer src="assets/store.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap nav">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">ϟ</span>TechStore</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
+    <button id="open-bag" class="bag-button" type="button" aria-haspopup="dialog">Bag <span id="bag-count">0</span></button>
+  </div></header>
+  <main class="wrap" id="main"><section class="section page split"><div><h1>About TechStore</h1><p class="lede">TechStore is a mock electronics storefront for a website traffic analysis experiment.</p><p class="body-copy">Explore the catalog, open product details or add items to your demo bag. The products and prices are illustrative.</p></div><div class="panel"><h2>Explore the store</h2><p class="body-copy">Browse the audio and workspace collection or try the enquiry form.</p><p class="body-copy"><a href="products.html">Browse products</a> · <a href="contact.html">Contact</a></p></div></section></main>
+  <footer><div class="wrap foot"><span>TechStore · Electronics demo</span><a href="about.html">About this project</a></div></footer>
+  <p id="store-status" class="sr-only" role="status"></p>
+  <dialog id="bag" aria-labelledby="bag-title">
+    <div class="dialog-top"><h2 id="bag-title">Your bag</h2><form method="dialog"><button class="button secondary">Close</button></form></div>
+    <ul id="bag-items"></ul><p>Subtotal <strong id="bag-total"></strong></p><p class="body-copy">This demo bag does not process orders.</p>
+  </dialog>
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="dialog-top"><h2 id="details-title"></h2><form method="dialog"><button class="button secondary">Close</button></form></div>
+    <p></p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,7 @@
+data/*actual*.csv
+data/*actual*.zip
+results/actual/
+.ipynb_checkpoints/
+__pycache__/
+# Keep authenticated Analytics evidence local.
+screenshots/ga4-*
