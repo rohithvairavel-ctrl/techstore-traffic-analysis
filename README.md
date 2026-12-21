@@ -6,9 +6,11 @@ TechStore is a four-page mock electronics store for measuring website traffic wi
 
 From this folder, run `python -m http.server 8000 --directory docs` and open [the local storefront](http://localhost:8000/). Browse Home, Products, About and Contact. Try the category filter, product details and demo bag. The contact form validates fictional input locally. The storefront has no payment or enquiry delivery service.
 
-The [public project repository](https://github.com/rohithvairavel-ctrl/techstore-traffic-analysis) uses the `docs/` folder for website files. Under **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` and `/docs`, then save. Verify the address shown by Pages before sharing it. [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+The [live TechStore website](https://rohithvairavel-ctrl.github.io/techstore-traffic-analysis/) is published from the project repository. The [public project repository](https://github.com/rohithvairavel-ctrl/techstore-traffic-analysis) uses the `docs/` folder for website files. Under **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` and `/docs`, then save. Verify the address shown by Pages before sharing it. [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## 2. Configure and verify GA4
+
+Google Analytics requires users to be 18 or older. For a student lab, an eligible instructor can own the property, configure collection, and supply the report CSV and screenshots. [Google Account age requirements](https://support.google.com/accounts/answer/1350409)
 
 1. In Analytics **Admin**, create the TechStore GA4 property. Set its reporting timezone to the one used for the lab.
 2. Add a **Web** data stream using the published site URL. Keep **Enhanced measurement** enabled. Open the stream details and copy its **Measurement ID** beginning with `G-`. [GA4 setup guide](https://support.google.com/analytics/answer/14183469)
